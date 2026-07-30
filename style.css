@@ -1,0 +1,108 @@
+/* 1. 全局背景颜色 - 换成更有质感的现代淡灰色 */
+.root-layout {
+    -fx-background-color: #F0F2F5; 
+    -fx-padding: 25;
+}
+
+/* 2. 主标题 */
+.header-title {
+    -fx-font-family: "Segoe UI", "Microsoft YaHei", sans-serif;
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2C3E50;
+    -fx-padding: 0 0 10 0;
+}
+
+/* 3. 白色表单卡片区域 - 让它在淡灰底色上浮现出来 */
+.form-card {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 12px;
+    -fx-border-radius: 12px;
+    -fx-padding: 20px;
+    /* 加强四周的柔和阴影，让卡片立体感更强 */
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.08), 15, 0, 0, 5);
+}
+
+/* 4. 输入框和下拉框标签 */
+.form-label {
+    -fx-font-family: "Segoe UI", sans-serif;
+    -fx-font-weight: bold;
+    -fx-text-fill: #4A5568;
+    -fx-font-size: 13px;
+}
+
+/* 5. 文本输入框与下拉框美化 */
+.text-field, .combo-box {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 6px;
+    -fx-border-radius: 6px;
+    -fx-border-color: #E2E8F0;
+    -fx-border-width: 1.5px;
+    -fx-padding: 6px 10px;
+}
+
+/* 输入框聚焦时的蓝色高亮效果 */
+.text-field:focused, .combo-box:focused {
+    -fx-border-color: #3182CE;
+    -fx-background-color: #F7FAFC;
+}
+
+/* ========================================================
+   6. 按钮区域 - 打造各不相同的丰富色彩，并加入精致的悬停特效
+   ======================================================== */
+.btn-base {
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-font-size: 13px;
+    -fx-background-radius: 6px;
+    -fx-padding: 9px 24px;
+    -fx-cursor: hand;
+    /* 按钮下方的立体小阴影 */
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.15), 6, 0, 0, 2);
+}
+
+/* 【按钮 1】Add Vehicle -> 活力翡翠绿 */
+.btn-add {
+    -fx-background-color: #10B981; 
+}
+.btn-add:hover {
+    -fx-background-color: #059669; /* 鼠标移上去变深 */
+    -fx-effect: dropshadow(three-pass-box, rgba(16,185,129,0.4), 10, 0, 0, 4); /* 带有绿色发光感 */
+}
+
+/* 【按钮 2】Search Car -> 科技皇家蓝 */
+.btn-search {
+    -fx-background-color: #2563EB; 
+}
+.btn-search:hover {
+    -fx-background-color: #1D4ED8; 
+    -fx-effect: dropshadow(three-pass-box, rgba(37,99,235,0.4), 10, 0, 0, 4); /* 带有蓝色发光感 */
+}
+
+/* 【按钮 3】Display All -> 高贵紫罗兰 */
+.btn-display {
+    -fx-background-color: #8B5CF6; 
+}
+.btn-display:hover {
+    -fx-background-color: #7C3AED; 
+    -fx-effect: dropshadow(three-pass-box, rgba(139,92,246,0.4), 10, 0, 0, 4); /* 带有紫色发光感 */
+}
+
+/* ======================================================== */
+
+/* 7. 输出控制台标签 */
+.output-label {
+    -fx-font-weight: bold;
+    -fx-text-fill: #718096;
+    -fx-font-size: 13px;
+}
+
+/* 8. 黑客极客风输出文本框 */
+.output-area {
+    -fx-control-inner-background: #1E293B; /* 深邃夜空蓝 */
+    -fx-text-fill: #38BDF8; /* 荧光极客蓝 */
+    -fx-font-family: "Consolas", "Courier New", monospace;
+    -fx-font-size: 13px;
+    -fx-background-radius: 10px;
+    -fx-border-radius: 10px;
+}
